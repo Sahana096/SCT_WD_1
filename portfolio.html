@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio – MyBrand</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">MyBrand</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li class="nav-item nav-home"><a href="index.html">Home</a></li>
+        <li class="nav-item nav-about"><a href="about.html">About</a></li>
+        <li class="nav-item nav-services"><a href="services.html">Services</a></li>
+        <li class="nav-item nav-portfolio"><a href="portfolio.html" class="active">Portfolio</a></li>
+        <li class="nav-item nav-contact"><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="page-hero-content">
+      <h1>Our <span>Portfolio</span></h1>
+      <p>A showcase of our best work across design, development, and marketing.</p>
+    </div>
+  </section>
+
+  <!-- FILTER TABS -->
+  <section class="section portfolio-page">
+    <div class="container">
+      <div class="filter-tabs">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="web">Web Design</button>
+        <button class="filter-btn" data-filter="app">Mobile App</button>
+        <button class="filter-btn" data-filter="brand">Branding</button>
+      </div>
+
+      <div class="portfolio-grid">
+
+        <div class="portfolio-card" data-category="web">
+          <div class="portfolio-thumb thumb-1"></div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">Web Design</span>
+            <h3>Project Alpha</h3>
+            <p>A modern e-commerce platform with seamless UX and high conversion rates.</p>
+            <a href="#" class="link-arrow">View Project →</a>
+          </div>
+        </div>
+
+        <div class="portfolio-card" data-category="app">
+          <div class="portfolio-thumb thumb-2"></div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">Mobile App</span>
+            <h3>Project Beta</h3>
+            <p>A cross-platform fitness tracking app with real-time analytics.</p>
+            <a href="#" class="link-arrow">View Project →</a>
+          </div>
+        </div>
+
+        <div class="portfolio-card" data-category="web">
+          <div class="portfolio-thumb thumb-3"></div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">E-Commerce</span>
+            <h3>Project Gamma</h3>
+            <p>Full-stack online store with payment integration and inventory management.</p>
+            <a href="#" class="link-arrow">View Project →</a>
+          </div>
+        </div>
+
+        <div class="portfolio-card" data-category="brand">
+          <div class="portfolio-thumb thumb-4"></div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">Branding</span>
+            <h3>Project Delta</h3>
+            <p>Complete brand identity redesign for a leading tech startup.</p>
+            <a href="#" class="link-arrow">View Project →</a>
+          </div>
+        </div>
+
+        <div class="portfolio-card" data-category="web">
+          <div class="portfolio-thumb thumb-5"></div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">SEO Campaign</span>
+            <h3>Project Epsilon</h3>
+            <p>Grew organic traffic by 300% in 6 months through targeted SEO strategy.</p>
+            <a href="#" class="link-arrow">View Project →</a>
+          </div>
+        </div>
+
+        <div class="portfolio-card" data-category="app">
+          <div class="portfolio-thumb thumb-6"></div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">Cloud Migration</span>
+            <h3>Project Zeta</h3>
+            <p>Migrated legacy infrastructure to AWS with zero downtime.</p>
+            <a href="#" class="link-arrow">View Project →</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 MyBrand. All rights reserved.</p>
+      <div class="social-links">
+        <a href="#">Twitter</a>
+        <a href="#">LinkedIn</a>
+        <a href="#">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
